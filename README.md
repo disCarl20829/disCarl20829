@@ -5,7 +5,7 @@
 
 ### 🚀 About Me
 - 🔭 Currently working on:  
-  👉 [An unnamed commission project]()
+  👉 [Perpetual Polyclinic: Advanced Hospital Management with AI-Assisted Insight](https://github.com/disCarl20829/perpoly-showcase)
 
 
 - 🌱 Learning:  
