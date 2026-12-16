@@ -9,7 +9,7 @@
 
 
 - 🌱 Learning:  
-  **Spring Boot • React.js • TypeScript**
+  **Nano • React.js • Machine Learning as DevOps**
 
 
 - 👯 Background / Experience:
