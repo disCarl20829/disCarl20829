@@ -93,7 +93,7 @@ Client projects, research prototypes and personal builds. Some repositories are 
 
 **AI tools:** Claude, OpenAI, Codex, TensorFlow, Kiro
 
-[Explore my full tech stack]([(https://carlzum.netlify.app/#modal/stack)])
+[Explore my full tech stack]([https://carlzum.netlify.app/#modal/stack])
 
 ---
 
