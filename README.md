@@ -7,19 +7,27 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently working on:  
+- 🔭 Currently working on:
+
   👉 [PerPoly — Hospital Management with AI-Assisted Insight](https://github.com/disCarl20829/perpoly-showcase)
-- 🌱 Learning:  
+  
+- 🌱 Learning:
+
   **Relational databases, CLI and AI integration**
+
 - 🎓 Studying:  
   BS Information Technology, Major in Information Security at USeP.
-- 👯 Background / Experience:  
+
+- 👯 Background / Experience:
+
   👉 Co-Founder & COO — [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)  
   👉 Co-Founder & Technical Lead — [PopAPic Photobooth](https://www.facebook.com/profile.php?id=61573260662717)  
-  👉 Student Intern — Animate Well Company  
-  👉 Creative Intern — Handl PH  
+  👉 Student Intern — Animate Well Company (Former)
+  👉 Creative Intern — Handl PH (Former)
   👉 First Author & Research Team Leader — [GarbMoCo](https://doi.org/10.30574/wjarr.2026.29.3.0589)  
   👉 [Graphic Design Portfolio](https://www.behance.net/gallery/251701087/My-Portfolio)
+
+  
 - 📫 Reach me at:  
   **carl.012908pepito@gmail.com**
 
@@ -57,7 +65,7 @@ Client projects, research prototypes and personal builds. Some repositories are 
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://carlzum.netlify.app/">🌐 Portfolio</a>
+  <a href="https://carlzum.netlify.app/">🌐</a>
 </p>
 
 ---
