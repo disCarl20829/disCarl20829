@@ -1,57 +1,68 @@
-<h1 align="center">Mabuhay, I'm Carl 👋</h1>
-
-<p align="center">
-  IT student, developer, graphic designer and entrepreneur from the Philippines.
-</p>
-
+<h1 align="center">Mabuhay 👋, I'm Carl</h1>
+<h3 align="center">An IT student, developer, graphic designer and entrepreneur from the Philippines 🇵🇭</h3>
 <p align="center"><i>Always in the making.</i></p>
+<p align="center">🌐 <a href="https://carlzum.netlify.app/"><b>My Portfolio</b></a></p>
 
-<p align="center">
-  <a href="https://carlzum.netlify.app/"><strong>Portfolio</strong></a> &nbsp;|&nbsp;
-  <a href="https://www.behance.net/gallery/251701087/My-Portfolio">Creative work</a> &nbsp;|&nbsp;
-  <a href="https://linkedin.com/in/carlos-anthony-u-pepito-55b1ab403">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:carl.012908pepito@gmail.com">Email</a>
-</p>
+---
 
-BS Information Technology, Major in Information Security — University of Southeastern Philippines.
+### 🚀 About Me
 
-## 🚀 Currently
+- 🔭 Currently working on:  
+  👉 [PerPoly — Hospital Management with AI-Assisted Insight](https://github.com/disCarl20829/perpoly-showcase)
+- 🌱 Learning:  
+  **Relational databases, CLI and AI integration**
+- 🎓 Studying:  
+  BS Information Technology, Major in Information Security at USeP.
+- 👯 Background / Experience:  
+  👉 Co-Founder & COO — [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)  
+  👉 Co-Founder & Technical Lead — [PopAPic Photobooth](https://www.facebook.com/profile.php?id=61573260662717)  
+  👉 Student Intern — Animate Well Company  
+  👉 Creative Intern — Handl PH  
+  👉 First Author & Research Team Leader — [GarbMoCo](https://doi.org/10.30574/wjarr.2026.29.3.0589)  
+  👉 [Graphic Design Portfolio](https://www.behance.net/gallery/251701087/My-Portfolio)
+- 📫 Reach me at:  
+  **carl.012908pepito@gmail.com**
 
-- 🔭 **Building:** [PerPoly](https://github.com/disCarl20829/perpoly-showcase) and [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)
-- 🌱 **Learning:** Relational databases, terminal workflows and AI integration
-- 🎨 **Creating:** [Graphic design portfolio](https://www.behance.net/gallery/251701087/My-Portfolio)
+---
 
-## 💼 Experience
+### 🛠️ My Builds
 
-| Organization | Role |
-| --- | --- |
-| [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967) | Co-Founder & COO |
-| [PopAPic Photobooth](https://www.facebook.com/profile.php?id=61573260662717) | Co-Founder & Technical Lead |
-| Animate Well Company | Student Intern |
-| Handl PH | Creative Intern |
+Client projects, research prototypes and personal builds. Some repositories are public showcases of private projects.
 
-Freelance programming and graphic design.
-
-## 🛠️ Projects
-
-| Project | Description | Role |
+| | Project | Description |
 | --- | --- | --- |
-| [PerPoly](https://github.com/disCarl20829/perpoly-showcase) | Hospital management software with AI-assisted insight. | Project Lead |
-| [Hulaw](https://github.com/disCarl20829/hulaw-prototype-nasa) ([Live](https://hulaw.earth)) | Drought intelligence platform using NASA data. | Main Programmer |
-| [GarbMoCo](https://github.com/disCarl20829/garbmoco-showcase) | Published research on web-based solid waste monitoring. | Research Team Leader |
-| [PopAPic](https://github.com/disCarl20829/popapic-photobooth-showcase) | Custom photobooth software and flexible print layouts. | Technical Lead |
-| [CleanPulse](https://github.com/disCarl20829/clean-pulse) | Solid waste reporting and collection monitoring. | Contributing Programmer |
-| [Manaklay Nexus](https://github.com/disCarl20829/manaklay-nexus-multisystem-showcase) | Accounting, inventory and business management for a beach resort. | Project Lead |
-| [TaskWeave](https://github.com/disCarl20829/taskweave-aw-task-management) | Kanban task management system built during my internship. | Student Intern |
-| [HandVision](https://github.com/disCarl20829/hand-vision) | ASL alphabet recognition and educational minigames. | Project Lead |
-| [CadetSync](https://github.com/disCarl20829/cadetsync-attendance-system-showcase) | QR-assisted university ROTC attendance management. | Project Lead |
-| Mr Tarpz | Accounting and inventory for a local printing shop. | Contributing Programmer |
+| 💻 | [PerPoly](https://github.com/disCarl20829/perpoly-showcase) | Hospital management software with AI-assisted insight. |
+| 🌏 | [Hulaw](https://github.com/disCarl20829/hulaw-prototype-nasa) ([Live](https://hulaw.earth)) | Drought intelligence platform using NASA data. |
+| 🔍 | [GarbMoCo](https://github.com/disCarl20829/garbmoco-showcase) | Published research on web-based solid waste monitoring. |
+| 📸 | [PopAPic](https://github.com/disCarl20829/popapic-photobooth-showcase) | Custom photobooth software and flexible print layouts. |
+| 🌱 | [CleanPulse](https://github.com/disCarl20829/clean-pulse) | Solid waste reporting and collection monitoring. |
+| 💻 | [Manaklay Nexus](https://github.com/disCarl20829/manaklay-nexus-multisystem-showcase) | Accounting, inventory and business management for a beach resort. |
+| 📝 | [TaskWeave](https://github.com/disCarl20829/taskweave-aw-task-management) | Kanban task management system built during my internship. |
+| 🧠 | [HandVision](https://github.com/disCarl20829/hand-vision) | ASL alphabet recognition and educational minigames. |
+| 📋 | [CadetSync](https://github.com/disCarl20829/cadetsync-attendance-system-showcase) | QR-assisted university ROTC attendance management. |
+| 💻 | Mr Tarpz | Accounting and inventory for a local printing shop. |
 
 [View all projects](https://carlzum.netlify.app/#build)
 
-Client projects may have public showcase repositories rather than their complete private source code.
+---
 
-## 💻 Tech stack
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://twitter.com/cattzupp">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/carlos-anthony-u-pepito-55b1ab403">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://carlzum.netlify.app/">🌐 Portfolio</a>
+</p>
+
+---
+
+### 🛠️ Languages & Tools
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="34" height="34" />
@@ -72,14 +83,9 @@ Client projects may have public showcase repositories rather than their complete
 
 [Explore my full tech stack](https://carlzum.netlify.app/#stack)
 
-## 🏆 Research & communities
+---
 
-- First Author, Research Team Leader & Lead Programmer — [GarbMoCo](https://doi.org/10.30574/wjarr.2026.29.3.0589)
-- Public Information Office — Staff, USeP Tagum Student Council
-- Brands & Designs Member, USeP Desiniano Club
-- Member, CyberPH
-
-## 📊 GitHub stats
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=disCarl20829&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
