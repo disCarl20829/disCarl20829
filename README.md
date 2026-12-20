@@ -15,13 +15,13 @@
 
 BS Information Technology, Major in Information Security — University of Southeastern Philippines.
 
-## Currently
+## 🚀 Currently
 
-- **Building:** [PerPoly](https://github.com/disCarl20829/perpoly-showcase) and [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)
-- **Learning:** Relational databases, terminal workflows and AI integration
-- **Creating:** [Graphic design portfolio](https://www.behance.net/gallery/251701087/My-Portfolio)
+- 🔭 **Building:** [PerPoly](https://github.com/disCarl20829/perpoly-showcase) and [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)
+- 🌱 **Learning:** Relational databases, terminal workflows and AI integration
+- 🎨 **Creating:** [Graphic design portfolio](https://www.behance.net/gallery/251701087/My-Portfolio)
 
-## Experience
+## 💼 Experience
 
 | Organization | Role |
 | --- | --- |
@@ -32,7 +32,7 @@ BS Information Technology, Major in Information Security — University of South
 
 Freelance programming and graphic design.
 
-## Projects
+## 🛠️ Projects
 
 | Project | Description | Role |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ Freelance programming and graphic design.
 
 Client projects may have public showcase repositories rather than their complete private source code.
 
-## Tech stack
+## 💻 Tech stack
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="34" height="34" />
@@ -72,14 +72,14 @@ Client projects may have public showcase repositories rather than their complete
 
 [Explore my full tech stack](https://carlzum.netlify.app/#stack)
 
-## Research & communities
+## 🏆 Research & communities
 
 - First Author, Research Team Leader & Lead Programmer — [GarbMoCo](https://doi.org/10.30574/wjarr.2026.29.3.0589)
 - Public Information Office — Staff, USeP Tagum Student Council
 - Brands & Designs Member, USeP Desiniano Club
 - Member, CyberPH
 
-## GitHub stats
+## 📊 GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=disCarl20829&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
