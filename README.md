@@ -23,8 +23,12 @@
   👉 Co-Founder & COO — [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)  
   👉 Co-Founder & Technical Lead — [PopAPic Photobooth](https://www.facebook.com/profile.php?id=61573260662717)  
   👉 Student Intern — Animate Well Company (Former)
+
   👉 Creative Intern — Handl PH (Former)
-  👉 First Author & Research Team Leader — [GarbMoCo](https://doi.org/10.30574/wjarr.2026.29.3.0589)  
+
+  👉 First Author & Research Team Leader — [GarbMoCo](https://doi.org/10.30574/wjarr.2026.29.3.0589)
+
+  
   👉 [Graphic Design Portfolio](https://www.behance.net/gallery/251701087/My-Portfolio)
 
   
