@@ -20,8 +20,12 @@
 
 - 👯 Background / Experience:
 
-  👉 Co-Founder & COO — [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)  
-  👉 Co-Founder & Technical Lead — [PopAPic Photobooth](https://www.facebook.com/profile.php?id=61573260662717)  
+  👉 Co-Founder & COO — [3P I.T. Services](https://www.facebook.com/profile.php?id=61572073283967)
+
+  
+  👉 Co-Founder & Technical Lead — [PopAPic Photobooth](https://www.facebook.com/profile.php?id=61573260662717)
+
+  
   👉 Student Intern — Animate Well Company (Former)
 
   👉 Creative Intern — Handl PH (Former)
