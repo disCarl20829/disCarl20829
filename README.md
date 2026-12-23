@@ -51,7 +51,7 @@ Client projects, research prototypes and personal builds. Some repositories are 
 | 💻 | [Manaklay Nexus](https://github.com/disCarl20829/manaklay-nexus-multisystem-showcase) | Accounting, inventory and business management for a beach resort. |
 | 📝 | [TaskWeave](https://github.com/disCarl20829/taskweave-aw-task-management) | Kanban task management system built during my internship. |
 | 🧠 | [HandVision](https://github.com/disCarl20829/hand-vision) | ASL alphabet recognition and educational minigames. |
-| 📋 | [CadetSync](https://github.com/disCarl20829/cadetsync-attendance-system-showcase) | QR-assisted university ROTC attendance management. |
+| 📋 | [GawiQR](https://github.com/disCarl20829/cadetsync-attendance-system-showcase) | QR-assisted university ROTC attendance management. |
 | 💻 | Mr Tarpz | Accounting and inventory for a local printing shop. |
 
 [View all projects](https://carlzum.netlify.app/#build)
